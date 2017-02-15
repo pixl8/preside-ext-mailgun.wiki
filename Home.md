@@ -9,5 +9,7 @@ Currently, the extension provides:
 
 ## Guides
 
+* [Installing the extension](installation)
 * [Configuring the Service Provider in Preside](Configuring-the-Service-Provider)
 * [Configuring webhooks in Mailgun](configuring-webhooks)
+

@@ -1,5 +1,3 @@
-## Welcome
-
 This extension provides integration for Mailgun with Preside's email centre (Preside 10.8 and above).
 
 Currently, the extension provides:

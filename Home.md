@@ -9,5 +9,5 @@ Currently, the extension provides:
 
 ## Guides
 
-* [[configuring-service-provider]]
+* [[Configuring-the-Service-Provider]]
 * [[configuring-webhooks]]

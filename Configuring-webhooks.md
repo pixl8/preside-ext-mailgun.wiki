@@ -1,8 +1,6 @@
 In order for the Preside Email Centre to keep up to date with bounces, deliveries, etc. you should configure it to post notifications to the `/mailgun/hooks/` endpoint for your site (important trailing slash).
 
-If your site's domain was `www.test.com`, you would configure your domains in Mailgun to post hooks to: `https://www.test.com/mailgun/hooks/`. 
-
-See screenshot below for an exmple:
+If your site's domain was `www.test.com`, you would configure your domains in Mailgun to post hooks to: `https://www.test.com/mailgun/hooks/`. See screenshot below for an exmple:
 
 ![Screenshot showing webhook configuration in Mailgun](https://github.com/pixl8/preside-ext-mailgun/blob/stable/docs/images/mailgun-hooks-settings.jpg)
 

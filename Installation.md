@@ -1,22 +1,14 @@
-Install the extension to your application via either of the methods detailed below (Git submodule / CommandBox) and then enable the extension by opening up the Preside developer console and entering:
+From the root of your application, type the following command (using [CommandBox](https://www.ortussolutions.com/products/commandbox)):
 
 ```
-extension enable preside-ext-mailgun
+box install preside-ext-mailjet
+```
+
+### Additional step for Preside 10.8 and below
+
+If you are not already on Preside 10.9 or above, you'll need to enable the extension by opening up the Preside developer console and entering:
+
+```
+extension enable preside-ext-mailjet
 reload all
-```
-
-### CommandBox (box.json) method
-
-From the root of your application, type the following command:
-
-```
-box install preside-ext-mailgun
-```
-
-### Git Submodule method
-
-From the root of your application, type the following command:
-
-```
-git submodule add https://github.com/pixl8/preside-ext-mailgun.git application/extensions/preside-ext-mailgun
 ```
